@@ -1,0 +1,1 @@
+To access the login page, go to https://adab.bearcats.dev/login
